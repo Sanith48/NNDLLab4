@@ -1,0 +1,13 @@
+# Ignore dataset folders (large) — user requested not to push dataset
+/lab4/seg_train/
+/lab4/seg_test/
+/lab4/seg_pred/
+
+# Python virtual environment
+/.venv/
+
+# Cache and editor files
+__pycache__/
+*.py[cod]
+.vscode/
+.DS_Store
